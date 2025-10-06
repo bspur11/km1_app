@@ -10,4 +10,4 @@ const inkItemSchema = new mongoose.Schema(
   { timestamps: true }
 );
 
-export default mongoose.model('InkItem', inkItemSchema);
+export default mongoose.model('inkItem', inkItemSchema);
